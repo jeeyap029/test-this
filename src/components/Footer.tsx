@@ -28,11 +28,12 @@ export const Footer = () => {
             <h4 className="font-heading text-xs font-bold uppercase tracking-wider text-foreground mb-3">Sitemap</h4>
             <div className="grid grid-cols-2 gap-2 text-xs text-muted">
               <Link href="/" className="hover:text-accent transition-colors">Home</Link>
-              <Link href="/assessment" className="hover:text-accent transition-colors">Health Assessment</Link>
-              <Link href="/weight-loss" className="hover:text-accent transition-colors">Weight Loss Planner</Link>
+              <Link href="/bmi-calculator" className="hover:text-accent transition-colors">BMI Calculator</Link>
               <Link href="/diet-plan" className="hover:text-accent transition-colors">Diet Plans</Link>
               <Link href="/workout-plan" className="hover:text-accent transition-colors">Workout Plans</Link>
-              <Link href="/progress-tracker" className="hover:text-accent transition-colors">Progress Tracker</Link>
+              <Link href="/yoga-center" className="hover:text-accent transition-colors">Yoga Center</Link>
+              <Link href="/progress-tracker" className="hover:text-accent transition-colors">Weight Loss Tracker</Link>
+              <Link href="/wellness-blog" className="hover:text-accent transition-colors">Wellness Blog</Link>
               <Link href="/contact" className="hover:text-accent transition-colors">Contact</Link>
             </div>
           </div>

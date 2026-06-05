@@ -59,8 +59,8 @@ export default function HomePage() {
 
   const stats = [
     { value: 50000, label: "Active Users", suffix: "+" },
-    { value: 1500000, label: "Calories Burned", suffix: "+" },
-    { value: 20000, label: "Success Stories", suffix: "+" },
+    { value: 1500000, label: "Kg Lost", suffix: "+", decimals: 1 },
+    { value: 98, label: "Satisfaction Rate", suffix: "%" },
     { value: 4.9, label: "User Rating", suffix: "/5", decimals: 1 }
   ];
 
@@ -79,9 +79,9 @@ export default function HomePage() {
   ];
 
   const testimonials = [
-    { name: "Priya Patel", lost: "Lost 10 kg in 4 Months", story: "HOME FIT helped me build healthy habits without joining a gym.", initials: "PP" },
-    { name: "Rahul Sharma", lost: "Lost 12 kg in 3 Months", story: "The personalized home workout and diet plans were easy to follow. I achieved my goal weight ahead of schedule!", initials: "RS" },
-    { name: "Jeeya Patel", lost: "Lost 8 kg in 3 Months", story: "The Indian vegetarian diet plans were incredibly easy to cook. It fits my daily home schedule perfectly.", initials: "JP" }
+    { name: "Rahul Patel", city: "Ahmedabad", lost: "Lost 12 kg in 4 Months", story: "HOME FIT helped me lose weight without joining a gym.", initials: "RP" },
+    { name: "Priya Patel", city: "Mumbai", lost: "Lost 10 kg in 4 Months", story: "The Indian vegetarian diet plans were incredibly easy to follow. Fit my daily home schedule perfectly.", initials: "PP" },
+    { name: "Jeeya Patel", city: "Ahmedabad", lost: "Lost 8 kg in 3 Months", story: "The personalized home workout and diet plans were so easy to do from home. I achieved my target weight safely!", initials: "JP" }
   ];
 
   const faqItems = [
@@ -110,23 +110,23 @@ export default function HomePage() {
               HOME FIT: Health & Wellness Platform
             </div>
             <h1 className="font-heading text-4xl font-extrabold tracking-tight sm:text-6xl leading-none">
-              Transform Your Body <br />
-              <span className="text-accent">From Home</span>
+              Get Fit At Home <br />
+              <span className="text-accent">With HOME FIT</span>
             </h1>
             <p className="text-sm sm:text-base text-slate-300 max-w-xl mx-auto leading-relaxed">
-              Get personalized weight-loss plans, healthy diet recommendations, home workouts, and wellness guidance designed for your body and goals.
+              Personalized diet plans, home workouts, yoga routines, calorie tracking, and wellness coaching designed to help you achieve your weight loss goals.
             </p>
             
             <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
               <Link
-                href="/assessment"
+                href="/bmi-calculator"
                 className="w-full sm:w-auto inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-accent px-8 font-semibold text-white hover:bg-accent-hover transition-colors shadow-lg shadow-accent/20 cursor-pointer"
               >
                 Start Assessment
                 <ChevronRight className="h-4.5 w-4.5" />
               </Link>
               <Link
-                href="/weight-loss"
+                href="/diet-plan"
                 className="w-full sm:w-auto inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-slate-500 bg-slate-900/50 backdrop-blur-sm px-8 font-semibold text-white hover:bg-white/10 transition-colors cursor-pointer"
               >
                 Explore Plans
@@ -239,7 +239,7 @@ export default function HomePage() {
                     {ts.initials}
                   </div>
                   <div>
-                    <strong className="text-xs font-bold text-foreground block">{ts.name}</strong>
+                    <strong className="text-xs font-bold text-foreground block">{ts.name} <span className="text-muted font-normal">({ts.city})</span></strong>
                     <span className="text-[10px] text-accent block font-semibold">{ts.lost}</span>
                   </div>
                 </div>

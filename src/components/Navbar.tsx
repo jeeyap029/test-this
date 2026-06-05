@@ -47,11 +47,12 @@ export const Navbar = () => {
 
   const navLinks = [
     { name: 'Home', path: '/' },
-    { name: 'Health Assessment', path: '/assessment' },
-    { name: 'Weight Loss Planner', path: '/weight-loss' },
+    { name: 'BMI Calculator', path: '/bmi-calculator' },
     { name: 'Diet Plans', path: '/diet-plan' },
     { name: 'Workout Plans', path: '/workout-plan' },
-    { name: 'Progress Tracker', path: '/progress-tracker' },
+    { name: 'Yoga Center', path: '/yoga-center' },
+    { name: 'Weight Loss Tracker', path: '/progress-tracker' },
+    { name: 'Wellness Blog', path: '/wellness-blog' },
     { name: 'Contact', path: '/contact' },
   ];
 
