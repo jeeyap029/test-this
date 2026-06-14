@@ -1,14 +1,11 @@
 import type { Metadata } from "next";
-import { HealthProvider } from "@/context/HealthContext";
-import { Navbar } from "@/components/Navbar";
-import { Footer } from "@/components/Footer";
-import { AndroidAssistant } from "@/components/AndroidAssistant";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "HOME FIT - AI-Powered Health & Wellness Platform",
-  description: "Premium home weight loss planner and health tracker. Get customized Indian diet plans, bodyweight workouts, daily step goal calculators, and track your weight journey.",
-  keywords: ["home fitness", "weight loss", "step counter", "Indian diet plan", "yoga at home", "meditation"],
+  title: "CAFFINO | Handcrafted Premium 3D Coffee Experience",
+  description: "Experience the art of coffee. Discover handcrafted luxury coffee drinks, custom blends, and our artisan roasting process at CAFFINO.",
+  keywords: ["caffino", "premium coffee", "artisan coffee", "specialty espresso", "3d coffee cup", "coffee shop", "luxury cafe"],
+  authors: [{ name: "CAFFINO Roasters" }],
 };
 
 export default function RootLayout({
@@ -17,16 +14,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="h-full scroll-smooth">
-      <body className="min-h-full flex flex-col bg-background text-foreground transition-colors duration-300 font-sans">
-        <HealthProvider>
-          <Navbar />
-          <main className="flex-grow w-full bg-background/50 relative">
-            {children}
-            <AndroidAssistant />
-          </main>
-          <Footer />
-        </HealthProvider>
+    <html lang="en" className="h-full scroll-smooth dark">
+      <body className="min-h-full flex flex-col bg-background text-foreground transition-colors duration-350 font-sans antialiased selection:bg-accent selection:text-background">
+        <main className="flex-grow w-full bg-background relative overflow-x-hidden">
+          {children}
+        </main>
       </body>
     </html>
   );
